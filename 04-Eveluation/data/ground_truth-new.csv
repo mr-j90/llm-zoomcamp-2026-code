@@ -1,0 +1,516 @@
+question,document
+Can I still join the course if I found it late?,74eb249bbf
+Is it too late to sign up and start the course now?,74eb249bbf
+"If I join late, can I still get a certificate somehow?",74eb249bbf
+Do I have to finish my project before submissions close to get certified?,74eb249bbf
+What’s the deadline for project submission if I want the course certificate?,74eb249bbf
+"I signed up for LLM Zoomcamp, but I never got a confirmation email — should I be waiting for one?",977bf7786c
+Do I need some kind of acceptance email before I can start the LLM Zoomcamp lessons and homework?,977bf7786c
+"Is registration for the LLM Zoomcamp actually required, or can I just begin and submit assignments while it’s open?",977bf7786c
+How does the course check whether I’m officially registered for LLM Zoomcamp?,977bf7786c
+"Was the signup form just for interest, or does it mean I’m already accepted into LLM Zoomcamp?",977bf7786c
+How do students join the Office Hours or live workshop if the Zoom link isn’t public?,489dd1c9d9
+Where can I find the live stream for the workshop or office hours before it starts?,489dd1c9d9
+"Do students get access to the Zoom meeting link for live sessions, or is it just for instructors?",489dd1c9d9
+What’s the best place to watch the session live and ask questions during office hours?,489dd1c9d9
+"Should I type my questions in the chat during the live session, or is there another way to submit them?",489dd1c9d9
+"Where should I begin if I just joined the LLM Zoomcamp, and what docs or repo should I check first?",04919992b3
+"What’s the usual weekly routine for this course — do I watch videos first, then do the notebooks and homework?",04919992b3
+"Can I start the LLM Zoomcamp anytime, or are there fixed dates I need to follow?",04919992b3
+Where do I find the homework instructions and where do I submit my answers before the deadline?,04919992b3
+"Is the homework basically the same as the lessons, or does it use a different dataset or task?",04919992b3
+How do I find my own entry on the leaderboard if I can’t spot my name?,c2903069a0
+"Why does the leaderboard show a random name for me, and can I change it?",c2903069a0
+Where can I check what my display name is for the course?,c2903069a0
+How do I edit my course profile so my certificate doesn’t use the default name?,c2903069a0
+"What name ends up on the certificate, and which profile field should I change for that?",c2903069a0
+"Can I take the course at my own pace and still get the certificate, or is that only for the live cohort?",69d122f12e
+"If I go through the materials in self-paced mode, will I receive any certificate at the end?",69d122f12e
+Why isn’t a certificate available for people who do the course later on their own?,69d122f12e
+Do I need to be in the running cohort to do the peer reviews required for certification?,69d122f12e
+What happens if I finish the project after the course form is closed — can I still get certified?,69d122f12e
+"If I skipped the first homework, can I still earn the course certificate?",9f689c185f
+Do I have to complete every homework assignment to get certified?,9f689c185f
+What do I need to pass in order to receive the certificate?,9f689c185f
+Is homework required for the certificate or is it just optional?,9f689c185f
+"If homework isn’t mandatory, what part of the course actually matters for certification?",9f689c185f
+Why does the homework keep changing while I'm trying to work on it?,96286b4be4
+What does it mean when a homework title has [DRAFT] in it?,96286b4be4
+How can I tell if a homework is actually ready to do?,96286b4be4
+Is it safe to start homework before the final version is out?,96286b4be4
+When is homework considered final and no longer changing?,96286b4be4
+When is the next time this course will be offered?,bd31146b0e
+Do you know what term the course runs again after this round?,bd31146b0e
+Is there a date or season for the next course offering?,bd31146b0e
+When can I expect the course to be available again?,bd31146b0e
+What’s the next scheduled session for this course?,bd31146b0e
+Where can I find the course lectures or videos?,31456f4b5f
+Is there a main place I should open first to get to the lesson videos?,31456f4b5f
+How do I locate the videos for each lesson in the course materials?,31456f4b5f
+Should I use the GitHub repo or the YouTube playlist to find updated lesson videos?,31456f4b5f
+I'm looking for the lecture links — where are they listed in the course repo?,31456f4b5f
+Where should I go to see the current LLM Zoomcamp syllabus and course structure?,20c5a1347e
+How do I check the homework and deadlines for the LLM Zoomcamp?,20c5a1347e
+Is there one place to follow my progress in the LLM Zoomcamp?,20c5a1347e
+"What platform does the course use for tracking assignments, deadlines, and cohort info?",20c5a1347e
+Is the LLM Zoomcamp managed the same way as the other DataTalks.Club Zoomcamps?,20c5a1347e
+"Do we have live office hours for every module, or is everything just pre-recorded in the repo?",d65e05bd7a
+"When are the live sessions usually announced, and where should I check for them?",d65e05bd7a
+"If I get stuck on a module, should I ask in Slack instead of waiting for a live class?",d65e05bd7a
+Is there any extra paid support with regular Zoom office hours for this course?,d65e05bd7a
+"Are the extra office hours part of the free course, or do they belong to a separate community?",d65e05bd7a
+Can I count my Bluesky posts toward the learning in public credits?,dbf5369006
+Are Bluesky posts accepted as learning in public credit entries?,dbf5369006
+"If I share my progress on Bluesky, does that qualify for public learning credits?",dbf5369006
+Do Bluesky updates work for the course's learning in public requirement?,dbf5369006
+Is posting on Bluesky enough to earn learning in public credits?,dbf5369006
+What’s the Telegram link for LLM Zoomcamp?,054f3fd58f
+Is there a Telegram channel for the course I can join?,054f3fd58f
+Where should I go for LLM Zoomcamp announcements on Telegram?,054f3fd58f
+Do you have the Telegram group/channel URL for the course?,054f3fd58f
+"Which Telegram channel does LLM Zoomcamp use, and what is it for?",054f3fd58f
+Why does my FAQ dataset have a different number of rows than what’s shown in the course videos?,e2d595f23c
+I ran the code and the record count doesn’t match the lecture — is the FAQ data changing over time?,e2d595f23c
+"Why are the FAQ results in my notebook not the same as in the video, even though I followed the steps?",e2d595f23c
+"Did the dataset used in the recordings get updated later, or am I loading something wrong?",e2d595f23c
+I’m seeing more or fewer FAQ entries than in the lesson; is that because old questions get removed and new ones added?,e2d595f23c
+"If the homework form is still open after the deadline, does that mean I can still turn it in?",a9353fadfe
+The deadline already passed but the submission page is open — am I still allowed to submit?,a9353fadfe
+When does homework submission actually stop: at the deadline or only once the form closes?,a9353fadfe
+Can I submit late if the course form hasn’t been closed yet?,a9353fadfe
+Is it okay to send in my answers after the due date as long as the form is still available?,a9353fadfe
+Can I still turn in homework if the deadline passed but the submission form is open?,cdc3b285e5
+"Do you give any individual extensions for homework deadlines, or is that not possible?",cdc3b285e5
+What happens if I miss a homework deadline — can I submit it later or not?,cdc3b285e5
+"Does skipping a homework hurt my certificate, or is homework optional?",cdc3b285e5
+"If homework doesn't count for the certificate, what does it affect in the course?",cdc3b285e5
+Is the name I enter for my certificate visible to other people or shared anywhere else?,651ba06b34
+"Does the certificate name show up on the public leaderboard, or is that a different field?",651ba06b34
+"When I edit my course profile, which name is used for the leaderboard and which one goes on the certificate?",651ba06b34
+Can I keep my real name off the public course leaderboard but still have it printed on the certificate?,651ba06b34
+"Is the certificate name published online in any way, or is it only visible on the certificate itself?",651ba06b34
+Why doesn’t this course start with LangChain right away?,b7cdde6b25
+"What’s the reason we build prompting, retrieval, and indexing manually first?",b7cdde6b25
+Is LangChain considered too much for the basics in this module?,b7cdde6b25
+What do we gain by learning the core RAG pieces before using a framework?,b7cdde6b25
+Should I understand the low-level stuff before moving to LangChain or other LLM frameworks?,b7cdde6b25
+Why do I get an OpenAI API Error: Insufficient credits when I run responses.create?,f5df151c59
+What does it mean if responses.create fails with an insufficient credits error?,f5df151c59
+How can I fix the OpenAI error about insufficient credits in my account when using responses.create?,f5df151c59
+Is there a reason the OpenAI responses.create command stops with an Insufficient credits message?,f5df151c59
+Why am I seeing an OpenAI API error for insufficient credits while running the responses.create command?,f5df151c59
+Why am I getting a 429 RateLimitError from OpenAI even though my code looks fine?,152af39a53
+"Does OpenAI API have free usage, or do I need to add billing before using it?",152af39a53
+What should I do if the error says I exceeded my current quota or have insufficient_quota?,152af39a53
+How can I fix this quota problem in my account so the request works again?,152af39a53
+"After topping up my OpenAI account, do I need to change my API key or model name too?",152af39a53
+How much does it usually cost to use the OpenAI API for this course?,554d0eb78b
+Do I need to spend a lot of money to start using the OpenAI API?,554d0eb78b
+What’s the minimum I can recharge for the OpenAI API?,554d0eb78b
+Is the API usage in this course expensive or just a few cents?,554d0eb78b
+About how much should I expect to pay when I begin using OpenAI API?,554d0eb78b
+Do I need an OpenAI subscription or paid API access to finish the homework for this course?,85384a18e5
+Can I complete the course assignments without paying for OpenAI API?,85384a18e5
+Are there any free or cheap alternatives to OpenAI API that I can use for this course?,85384a18e5
+Where can I find the list of OpenAI API alternatives for the course?,85384a18e5
+"If I don’t want to use OpenAI, what options does the course recommend instead?",85384a18e5
+Why does the course use uv instead of pip and virtualenv for setup?,f81dea8f7e
+What makes uv faster or more convenient than the usual Python tools?,f81dea8f7e
+"Do I have to use uv in this course, or can I still use pip and virtualenv?",f81dea8f7e
+What can uv replace in a Python workflow besides pip?,f81dea8f7e
+"Why is uv recommended for managing Python versions, environments, and dependencies all in one place?",f81dea8f7e
+"Why does my Jupyter notebook not see OPENAI_API_KEY, even though I put it in .env?",86d99bbf21
+Do I need python-dotenv for the OpenAI key to work in the notebook?,86d99bbf21
+What should I run before creating the OpenAI client so the env vars get loaded?,86d99bbf21
+Could the problem be that my variable name in .env is wrong for the API key?,86d99bbf21
+How do I make sure the notebook picks up OPENAI_API_KEY from the .env file?,86d99bbf21
+How do I keep my API keys in a .env file and load them in Python without hardcoding them?,233dabe430
+What’s the easiest way to read OPENAI_API_KEY and other secrets from .env in a script?,233dabe430
+Do I need to install anything special to use .env files for API keys in Python?,233dabe430
+How should I set up .gitignore so my .env file never gets pushed to GitHub?,233dabe430
+"Can I store OPENAI, GROQ, and GEMINI keys in one .env file and access them with os.getenv()?",233dabe430
+Is it okay if I use a different LLM provider than the one suggested in the homework?,ee43413718
+"Do I have to stick with the recommended model, or can I switch to OpenAI, Gemini, Groq, or something else?",ee43413718
+Can I complete the RAG homework with a local model instead of a paid API?,ee43413718
+"If I choose a different provider, what parts of the code might I need to change?",ee43413718
+Where can I find a list of API alternatives for this course?,ee43413718
+How can I plug Google Gemini into the Module 1 notebook if I want to use the OpenAI-style endpoint instead of the usual setup?,0ae5c221b9
+What do I need in my `.env` and client config to call Gemini from the course notebook?,0ae5c221b9
+"Can I reuse the course `llm` helper with Gemini, and what parts of the notebook need changing for chat completions?",0ae5c221b9
+What’s the right way to set up an OpenAI client for Gemini models in the RAG module?,0ae5c221b9
+"If I switch the notebook to Gemini through the OpenAI-compatible API, do I need to update how responses and tools are handled?",0ae5c221b9
+"How do I get Ollama installed on my machine, and where do I download it from?",1d0b969028
+What should I do after installing Ollama if I want to try it locally for the first time?,1d0b969028
+How can I check that the Ollama server is actually running on my computer?,1d0b969028
+What’s the easiest way to install the Python Ollama client for use in a script?,1d0b969028
+Can you show me a tiny Python example for sending a prompt to Ollama and printing the reply?,1d0b969028
+How do I fix a connection refused error when I try my Ollama RAG homework?,c6fc2d4d11
+What should I do if Ollama stops responding and I get a refused connection message?,c6fc2d4d11
+Is there a way to restart the Ollama server from the notebook to solve this error?,c6fc2d4d11
+Do I need to rerun the cell with ollama serve after restarting the notebook?,c6fc2d4d11
+What command can I use to bring Ollama back up when prompting my RAG model fails?,c6fc2d4d11
+Why does my `tiktoken` token count not match the number OpenAI gives back for the same chat prompt?,bf0403d21b
+"In a `chat.completions.create()` request, what extra tokens are added around each message and why do they affect the total?",bf0403d21b
+How much overhead does OpenAI add for chat formatting before the assistant starts generating a reply?,bf0403d21b
+"Could spaces, blank lines, or weird Unicode characters make OpenAI report more tokens than my local count?",bf0403d21b
+"If my prompt text is 320 tokens locally but OpenAI says 327, what explains the difference?",bf0403d21b
+"How can I make my API key load automatically when I enter a project folder, so I don't have to export it in every new terminal?",8b2f5e9d04
+Is there a simple way to keep an `.env` file in a project and have the variables picked up without manually running export commands each time?,8b2f5e9d04
+What do I use instead of retyping `OPENAI_API_KEY` over and over in bash or zsh when I'm working on this course?,8b2f5e9d04
+"If I already have `direnv` set up, do I still need another tool for loading env vars from `.env` files?",8b2f5e9d04
+What's the recommended way to handle API secrets in GitHub Codespaces or in a Python script for this setup?,8b2f5e9d04
+How do I figure out the best field weights in minsearch without just guessing?,87d4ea4e08
+What’s the right way to tune search field weights for a small RAG project?,87d4ea4e08
+Should I use trial and error or some kind of evaluation set to pick weights for search fields?,87d4ea4e08
+How can I test different weights and know which one is actually better for retrieval?,87d4ea4e08
+What metrics should I check when comparing field-weight settings in a search engine?,87d4ea4e08
+"What should I do to clean up documents before using them in RAG, and what kind of junk should I remove?",649c280e6d
+"Do I need to keep things like titles, section headings, dates, page numbers, and speaker names when preparing data for retrieval?",649c280e6d
+"Is JSON the best format for RAG documents, or can I use something else as long as it’s structured and easy to process?",649c280e6d
+How should I split documents into chunks so related context stays together and retrieval works better?,649c280e6d
+"What kind of metadata is worth keeping for RAG, and does the exact document format depend on the source data?",649c280e6d
+"In GitHub Codespaces, uv keeps saying it failed to hardlink files — should I worry or is it just a warning?",acf8fa5356
+"If uv can’t hardlink from cache to the target folder, does the install still go through?",acf8fa5356
+How do I get rid of the uv hardlink warning for just my current terminal session?,acf8fa5356
+What’s the easiest way to make UV_LINK_MODE=copy stay on every time I open a shell?,acf8fa5356
+Is there a setting in uv for Codespaces so it uses copying instead of hardlinking?,acf8fa5356
+"How do I fix the ""dotenv is not recognized"" error in Python?",0bed1f48da
+What package do I need to install if load_dotenv is missing?,0bed1f48da
+Is python-dotenv the right install for using dotenv in my project?,0bed1f48da
+How can I add dotenv support with uv in this course setup?,0bed1f48da
+"After installing python-dotenv, how do I import and use load_dotenv?",0bed1f48da
+Can I do the course on my own laptop instead of using Codespaces?,aa310de435
+"Is Codespaces required, or can I set everything up locally for the RAG module?",aa310de435
+What do I need installed if I want to run the course outside Codespaces?,aa310de435
+"If I use a local setup, do I need to write down my environment somewhere?",aa310de435
+Why does the course recommend Codespaces if local setup is allowed?,aa310de435
+"If I leave my code in Codespaces without committing, where does it actually get stored?",610ccb23c0
+Does code in GitHub Codespaces stay safe if I don't push or commit it right away?,610ccb23c0
+What happens to my work in Codespaces if the VM gets stopped or deleted later?,610ccb23c0
+"Is it enough to just save files in Codespaces, or should I still commit often?",610ccb23c0
+Why do people keep saying to commit regularly when using Codespaces?,610ccb23c0
+"Why does WSL2 say the model needs more memory than what I have, even though my PC has enough RAM?",f3dd94f323
+How can I give WSL2 more RAM so I can run the model without that ResponseError?,f3dd94f323
+"Where exactly do I put the .wslconfig file on Windows, and what should I write inside it?",f3dd94f323
+"After changing the WSL2 memory setting, do I need to restart anything for it to take effect?",f3dd94f323
+How can I check in WSL whether the new memory limit was applied correctly?,f3dd94f323
+"Why does my GitHub Codespace keep getting stuck on “Finishing up,” and what can I try to get it to connect again?",830f3d2018
+"If Codespaces won’t open in VS Code desktop, is there a browser workaround or another browser I should use?",830f3d2018
+What should I do when my Codespace seems broken enough that restarting it doesn’t help anymore?,830f3d2018
+"Why did all my installed tools and changes disappear after a rebuild or a new Codespace, and is that expected?",830f3d2018
+"How can I avoid losing work in Codespaces, and is running the course locally an option if Codespaces keeps acting up?",830f3d2018
+"Can I swap OpenAI for another LLM provider in this RAG module, or is the course locked to OpenAI only?",c6ff9083c0
+"If the provider I want is blocked in my country, what are the easiest alternatives that still work with the course code?",c6ff9083c0
+"Do I need to rewrite the examples if I use Groq, OpenRouter, DeepSeek, Gemini, Mistral, or another OpenAI-style API?",c6ff9083c0
+Is it possible to run the model locally with Ollama or vLLM instead of calling an external API?,c6ff9083c0
+Where can I find a list of good OpenAI-compatible providers or local model tools for this course?,c6ff9083c0
+"In agentic RAG, what exactly counts as a tool or function the model can call?",c296ea5a21
+"Is there any real difference between tools and functions in this course, or are they basically the same thing?",c296ea5a21
+What kinds of external tasks can a model hand off to a tool when it needs help?,c296ea5a21
+How is tool use in agentic RAG different from the fixed retrieval step in basic RAG?,c296ea5a21
+When does the model decide to call a tool or function instead of just answering directly?,c296ea5a21
+Are there any free models that support tool use for development?,0d74a3616f
+Which Groq models can I use for tool calling without paying?,0d74a3616f
+"Besides Groq, what other providers have tool or function calling support?",0d74a3616f
+"If I switch away from OpenAI, will I need to change my code for tools?",0d74a3616f
+Where can I find the Groq docs for using tools with their models?,0d74a3616f
+Why do I get `AttributeError: 'str' object has no attribute 'output'` when I call OpenAI Responses API with a model that isn't from OpenAI?,9e7b3f0c25
+"If I'm using Mistral or Groq, should I still read from `response.output`, or is there a different way to get the text back?",9e7b3f0c25
+What should I use instead of `client.responses.create(...)` for a non-OpenAI model in the agent code?,9e7b3f0c25
+How do I access the assistant message when I use the chat completions endpoint with another provider?,9e7b3f0c25
+"Can I still use the older `chat.completions` API for the homework, or do I have to switch everything to the new Responses API?",9e7b3f0c25
+How should I define the weather tool JSON for Azure OpenAI so it stops complaining about a missing tools[0].function field?,b9c7c6bb34
+My Azure OpenAI request keeps failing with a 400 error about tools[0].function — what does the tool object need to look like?,b9c7c6bb34
+What’s the correct structure for get_weather_tool when using Azure OpenAI function calling?,b9c7c6bb34
+"Why am I seeing a missing required parameter for tools[0].function, and how do I fix the tool definition?",b9c7c6bb34
+Can you show the full JSON for a get_weather function tool that works with Azure OpenAI?,b9c7c6bb34
+Why do I get a 404 in toyaikit when I try Groq or another non-OpenAI model?,0224d980b3
+How can I make toyaikit work with Groq instead of OpenAI responses API?,0224d980b3
+"Is there a way to use Anthropic Claude with toyaikit, and what runner should I pick?",0224d980b3
+Do I need to change anything in the code if I want to use chat completions with an OpenAI-compatible provider?,0224d980b3
+"What does runner.loop do in toyaikit, and how is it different from runner.run()?",0224d980b3
+Where do I actually find the Module 1 homework questions for this course?,53f15299b6
+Is there a GitHub link for the 2026 Module 1 homework instructions?,53f15299b6
+Do I need to check the course platform or the repo for homework details?,53f15299b6
+Where are the cohort materials for Module 1 posted?,53f15299b6
+"If I only use the course platform, will I miss any extra homework context?",53f15299b6
+Why am I getting an empty list after filtering my query in the homework?,83da208a64
+Could this empty result be caused by a mistake while indexing the data?,83da208a64
+Do I need to set the index settings before I add the documents?,83da208a64
+What should I check first if my filters and query return nothing?,83da208a64
+How do I fix the homework issue where the query keeps returning an empty list?,83da208a64
+"Why do I get a 402 error from OpenRouter when I call responses.create(), and how can I stop it?",cfb07a27d5
+Is there a recommended max_output_tokens value for the Module 1 homework so OpenRouter doesn’t reject my request?,cfb07a27d5
+"Where should I add max_output_tokens in rag_helper.py for the homework, and what should it look like?",cfb07a27d5
+"For the ToyAIKit question in Q6, how do I pass max_output_tokens through OpenAIClient?",cfb07a27d5
+"My OpenRouter setup still fails after lowering max_output_tokens — what else should I check in my .env, key limits, or model choice?",cfb07a27d5
+"In the Module 1 homework, what does it actually mean to point RAG at the chunk index instead of the original docs?",b4300adeb1
+Do I need to build the search index from the split chunks or from the full documents in the homework?,b4300adeb1
+"When using RAG here, should the prompt get whole documents or only the retrieved chunks?",b4300adeb1
+What’s the difference between fitting the index on `documents` and fitting it on `chunks`?,b4300adeb1
+Why does using the chunked index reduce the amount of context sent to the model?,b4300adeb1
+"For the homework, do my answers have to exactly match the multiple-choice options, or is picking the nearest one okay?",5e4ca64cb5
+"If my numeric result is a little off from the choices, should I still select the closest option?",5e4ca64cb5
+What usually causes small mismatches between my homework answer and the listed options?,5e4ca64cb5
+My answer is way different from all the options — what should I check first?,5e4ca64cb5
+Can different dataset versions or rounding make the homework output not line up exactly with the choices?,5e4ca64cb5
+Where do I look first if the Module 1 homework wording is confusing on the course page?,7d3a2e3505
+Is there a separate GitHub page for the 2026 Module 1 homework instructions?,7d3a2e3505
+Why does the homework sometimes feel different from what was taught in the lesson?,7d3a2e3505
+"If I still don't get the assignment after checking the instructions, what's the best way to ask for help?",7d3a2e3505
+"Should I paste screenshots in Slack when asking about a homework problem, or is text output better?",7d3a2e3505
+How am I supposed to count tokens for Module 1 homework if I'm using a provider other than OpenAI?,fe8fed31e6
+"If my model response has token usage info, which field should I look at for the homework?",fe8fed31e6
+"Can I just use tiktoken or cl100k_base for Gemini, Mistral, Groq, or Hugging Face in this homework?",fe8fed31e6
+What should I do if my LLM provider doesn't give me token usage in the response object?,fe8fed31e6
+"For the multiple-choice homework questions, what should I pick if the token count isn't exact?",fe8fed31e6
+"Why does the homework checker say my repo URL is not returning 200, and what should I change so it passes?",bcdb8740ce
+I submitted my GitHub link but the grader gets 404/500 — could the repo being private or the URL format be the problem?,bcdb8740ce
+Do I need to remove the `.git` from my repo link before submitting homework for the checker to access it?,bcdb8740ce
+How can I tell if my submission URL is actually reachable publicly before I send it in?,bcdb8740ce
+My homework was rejected because the repo link failed when fetched — what are the common mistakes people make with that URL?,bcdb8740ce
+"What exactly are embeddings in vector search, and why do we need them?",69430a79a8
+How do embeddings turn non-numeric data into numbers without losing meaning?,69430a79a8
+"If two texts are similar, do embeddings really give them close vectors?",69430a79a8
+How does vector proximity help with semantic similarity in search?,69430a79a8
+"What’s the connection between embeddings, vector space models, and dimensionality reduction?",69430a79a8
+How can I get rid of the warning about model multi-qa-mpnet-base-dot-v1 being made on sentence-transformers v3.0.0 bet?,aa3f597424
+Is there a way to suppress the sentence-transformers warning without changing my code?,aa3f597424
+What should I install to stop the warning about that model version mismatch?,aa3f597424
+Do I need to upgrade sentence-transformers to fix the multi-qa-mpnet-base-dot-v1 warning?,aa3f597424
+What pip command will silence the warning from sentence-transformers about v3.0.0?,aa3f597424
+Why did the lesson use `.dot(...)` straight away for cosine similarity?,92cd22cada
+When is dot product the same as cosine similarity in vector search?,92cd22cada
+Why do we need to normalize vectors in the homework but not in the lesson?,92cd22cada
+"Are the embeddings from `model.encode(...)` already unit length, or do we have to normalize them first?",92cd22cada
+"With TF-IDF plus SVD, can I just use dot product for similarity, or do I need normalization first?",92cd22cada
+"When I'm building vector search for a FAQ, should I embed the question, the answer, or both together?",5c4a8d2e60
+"Is there a best choice between indexing only the answer text, only the question, or question plus answer for retrieval?",5c4a8d2e60
+"Why would embedding just the answer work in FAQ search, and when is it better to use the question instead?",5c4a8d2e60
+"Does combining the question and answer into one embedding usually improve hit rate, or is it just more expensive?",5c4a8d2e60
+"How should I decide which embedding setup to use for my dataset: question only, text only, or both?",5c4a8d2e60
+How does cosine similarity measure how close two document vectors are in text analysis?,db78580409
+What does cosine similarity actually calculate between two non-zero vectors?,db78580409
+Why is cosine similarity useful when comparing documents with word counts or TF-IDF?,db78580409
+"What do the values -1, 0, and 1 mean in cosine similarity?",db78580409
+Is cosine similarity the same as comparing the angle between two vectors?,db78580409
+Why does cosine similarity become just a dot product once the vectors are normalized?,95feb4e75b
+How does normalizing embeddings make cosine similarity ignore vector length?,95feb4e75b
+Why can we compute cosine similarity with matrix multiplication in vector search?,95feb4e75b
+What is the connection between unit-length vectors and cosine similarity?,95feb4e75b
+"If the query and embeddings are normalized, why does the similarity calculation get so much simpler?",95feb4e75b
+"For Module 2, do I actually need to create a brand new GitHub repo, or is opening another codespace from the same repo enough?",1e829a8c6f
+Why does Module 2 recommend a separate codespace instead of reusing the one I used for Module 1?,1e829a8c6f
+"If the vector search setup is heavier, can I just stop or delete that codespace later without affecting my main repo?",1e829a8c6f
+"Since the codespace might be removed later, do I need to commit my Module 2 work to GitHub to keep it safe?",1e829a8c6f
+"Is a codespace basically just the environment created from my existing repository, or is it something separate from the repo itself?",1e829a8c6f
+Why is download.py stuck at 0% when I try to get model.onnx from HuggingFace?,29b69fbe0b
+"If the model download never starts, can I just grab model.onnx in the browser and put it in the right folder?",29b69fbe0b
+What should I do when HuggingFace download hangs because the connection seems slow or blocked?,29b69fbe0b
+Will download.py re-download model.onnx if I already saved it locally?,29b69fbe0b
+Where exactly do I need to place model.onnx so the script skips the download next time?,29b69fbe0b
+"Why do the dot-product version and the loop version of vector search not match exactly, even though they should be the same math?",e889793af9
+"Is it normal for `np.allclose(scores, scores_loop)` to fail when comparing vector search results from `X.dot(v_query)` and a Python loop?",e889793af9
+What causes the tiny differences between matrix-based scoring and the for-loop scoring in the vector search lesson?,e889793af9
+Should I worry if the scores from BLAS and from my manual loop are a few decimals apart in vector search?,e889793af9
+How can I compare the two vector search implementations correctly without expecting an exact numeric match?,e889793af9
+Why is my Q2 cosine similarity result not matching any of the multiple-choice answers in Module 2 homework?,eaa17a9dc6
+Could this be happening because I used sentence-transformers instead of the ONNX Embedder in embedder.py?,eaa17a9dc6
+"In the homework, am I supposed to embed the page content, or should I be using the filename / full record somehow?",eaa17a9dc6
+"Do I need to compare against the query vector from Q1, and are the vectors already normalized by the embedder?",eaa17a9dc6
+"If my cosine score is a little off from the listed choices, should I just choose the nearest option?",eaa17a9dc6
+How do I set up the Gemini key so Kestra can use it in the module?,3860e5fe8b
+Do I need to export both a normal API key and a SECRET_ version before starting Kestra?,3860e5fe8b
+What’s the right way to add OpenAI and Tavily credentials for the Kestra flows?,3860e5fe8b
+"Why is Kestra asking for base64-encoded secrets, and where should I put them?",3860e5fe8b
+"Inside a Kestra flow, how do I reference the Gemini secret without exposing the key?",3860e5fe8b
+"Why does Kestra AI Copilot keep saying it can only help with making flows, and what am I missing in the setup?",04440cab11
+Do I need to set a different environment variable for the Copilot than the one used by the flows?,04440cab11
+"I already have a Gemini key in my project, but the Copilot still refuses to answer — what should I check first?",04440cab11
+How can I make Kestra use Gemini properly after I export the API key?,04440cab11
+"Could this Copilot error be caused by a bad key, a typo, or hitting the free quota limit?",04440cab11
+Why does my Kestra flow say the Gemini key is missing even though I already exported SECRET_GEMINI_API_KEY?,c8ca21af33
+Could the base64 secret be broken if I used echo instead of echo -n when encoding the API key?,c8ca21af33
+"Do I need to restart Kestra after changing the environment variables, or will it pick up the new key automatically?",c8ca21af33
+"When calling the secret in the flow, should I use SECRET_GEMINI_API_KEY or just GEMINI_API_KEY inside secret(...) ?",c8ca21af33
+Is it better to store the keys in a .env file and start docker compose with --env-file instead of exporting everything in the shell?,c8ca21af33
+Why do we actually need an orchestrator like Kestra if a notebook can already run the code?,193612db63
+What does Kestra add beyond a normal script when you're building AI workflows?,193612db63
+"In this module, is Kestra mainly for orchestration, or is it also used to show AI features like Copilot and agents?",193612db63
+"How can Kestra help with things like retries, scheduling, monitoring, and secret handling in a real workflow?",193612db63
+"If I build a flow with one AI provider, can I switch to OpenAI, Gemini, or Anthropic without rewriting everything?",193612db63
+Why do I keep getting `JSONDecodeError: Expecting value` when I try to parse the LLM output for ground-truth questions?,a3c7e1b4f9
+How can I make the model return only valid JSON instead of markdown fences or extra text?,a3c7e1b4f9
+What should I change in my OpenAI call so `json.loads()` works without failing?,a3c7e1b4f9
+"Do I need to specify the exact JSON shape in the prompt, or is `response_format` enough?",a3c7e1b4f9
+Is there a similar way to force JSON output with other LLM providers like Gemini or Groq?,a3c7e1b4f9
+Why does my Jupyter notebook kernel crash when I try to embed the ground-truth set?,b8f2d6a30c
+What can I do if embedding the eval data runs out of memory on a small laptop or Codespaces?,b8f2d6a30c
+Is there a smaller sentence-transformers model I can use instead of the default embedder?,b8f2d6a30c
+"If I switch to a different embedding model, do I need to rerun the evaluation metrics?",b8f2d6a30c
+How can I avoid memory issues when generating embeddings for the ground-truth set in Jupyter?,b8f2d6a30c
+Why does my ground-truth generation still hit Gemini limits even after I added sleep between requests?,c1e9f4b820
+What should I do if a long tqdm loop burns through the daily quota on Gemini free tier?,c1e9f4b820
+Is there a cheaper API option I can use instead of Gemini for building the eval dataset?,c1e9f4b820
+How can I reduce rate limit problems when using a thread pool for LLM calls?,c1e9f4b820
+What's the best way to avoid losing progress if the API stops halfway through generating the dataset?,c1e9f4b820
+How do I fix the WinError 126 fbgemm.dll missing error on Windows when importing torch?,15e931476c
+Is installing the Visual C++ Redistributable enough to solve the fbgemm.dll dependency issue?,15e931476c
+"Do I need Visual Studio or Visual Studio Code to get rid of the ""specified module could not be found"" error with PyTorch?",15e931476c
+What should I install on Windows if torch fails to load fbgemm.dll or one of its dependencies?,15e931476c
+"Why am I seeing ""Error loading fbgemm.dll"" in Python on Windows, and what's the recommended fix?",15e931476c
+"I'm getting psycopg2 OperationalError saying it can't translate host name ""postgres"" when I run python prep.py. What should I change to fix it?",4b65d5542d
+"Why does python prep.py fail with could not translate host name ""postgres"" to address, and how do I resolve it?",4b65d5542d
+My prep script throws a psycopg2.OperationalError about the postgres host not being known. Is there a setting in .env I need to update?,4b65d5542d
+"When I try to run prep.py, I get an error that the postgres host is invalid. What is the correct value for POSTGRES_HOST?",4b65d5542d
+How can I fix the no such host is known error from psycopg2 in prep.py during Module 5 monitoring?,4b65d5542d
+How do I stop Pandas from cutting off long text in a column and show the full value instead?,641aedbbf5
+"In the offline-rag-evaluation notebook, what setting do I use to see the whole Explanation column from the judge LLM?",641aedbbf5
+Why does Pandas replace long column text with ... and how can I change that?,641aedbbf5
+What Pandas option should I set if I want unlimited column width when printing a dataframe?,641aedbbf5
+Is there a quick way to make Pandas display the entire text in a cell instead of only the first 50 characters?,641aedbbf5
+How do I normalize a vector stored in a Pandas DataFrame column?,5039707c1a
+What's the easiest way to normalize each vector in a Pandas Series?,5039707c1a
+Can I use NumPy and apply() to normalize vectors inside a DataFrame column?,5039707c1a
+How would I create a new column with normalized vectors from an existing one in pandas?,5039707c1a
+Is there a simple lambda function for normalizing vectors in a pandas column?,5039707c1a
+How can I get the 75th percentile of a Pandas DataFrame column?,b4c8ac5a0c
+What's the easiest way to calculate a 0.75 quantile from a Pandas Series?,b4c8ac5a0c
+"In Pandas, how do I find a column's percentile value, like the 75% one?",b4c8ac5a0c
+What method should I use to compute quantiles for a DataFrame column in Pandas?,b4c8ac5a0c
+How do you use `quantile()` in Pandas to get the 75% percentile?,b4c8ac5a0c
+"How do I delete every Docker container from the terminal, even the ones that are still running?",66ccbb7da0
+What’s the easiest command to force-remove all Docker images at once?,66ccbb7da0
+How can I wipe out all Docker volumes using a single terminal command?,66ccbb7da0
+"Is there a quick way to clean up my Docker setup by removing all containers, images, and volumes?",66ccbb7da0
+What commands should I run to fully clear Docker resources from the command line?,66ccbb7da0
+How do I stop Streamlit session state from letting feedback be sent more than once per submission?,2e729f1271
+Why does `st.session.submitted` keep getting set back to True even after I click one of the feedback buttons?,2e729f1271
+"In my Streamlit app, I want +1 or -1 feedback only once per ask result — how can I fix the session state issue?",2e729f1271
+What is the best way to disable the feedback buttons after the user submits text and chooses one rating?,2e729f1271
+Has anyone solved the problem where `st.session.submitted` changes again after a feedback button is pressed in Streamlit?,2e729f1271
+"Why do I get exec: ""streamlit"": executable file not found in $PATH when I start my app with docker-compose, even though it works locally?",e8df9f0d12
+Do I need a Dockerfile for a Streamlit app before running it with docker-compose?,e8df9f0d12
+What should I add to my docker-compose setup so Streamlit can actually start inside the container?,e8df9f0d12
+Is there a way to fix the container startup error without changing the app code itself?,e8df9f0d12
+"After changing my Docker config for Streamlit, what command should I run to rebuild everything and launch it again?",e8df9f0d12
+"Is the capstone supposed to be done solo, or can we team up with other students?",0fab61eca2
+Can I discuss the project idea with classmates and still submit my own version?,0fab61eca2
+"If multiple people work on the same system, what has to be separate for each person’s submission?",0fab61eca2
+Would a shared project be allowed if everyone has their own repo and their own part to grade?,0fab61eca2
+What happens if the project can’t be checked independently for each student?,0fab61eca2
+"Do I need to hand in two capstone projects, or is one enough?",d5fc98925d
+What does attempt 1 vs attempt 2 mean for the capstone submission?,d5fc98925d
+"If my first project submission doesn’t pass, can I fix it and send it again later?",d5fc98925d
+"Can I submit two projects just to get more experience, and do they need to be on different topics?",d5fc98925d
+"If I miss the first submission window, can I still join in for the second one and catch up?",d5fc98925d
+"Is the competition considered the capstone project, or is capstone separate?",e892d44e42
+"Can I do the Kaggle LLM competition with a team, even though the capstone itself is individual?",e892d44e42
+"If I join the math-kaggle-llm-competition, does that count toward my capstone work?",e892d44e42
+"Is it okay to participate in the competition as a group, while keeping the capstone solo?",e892d44e42
+"Do I have to use the competition as my capstone, or can I treat them as different things?",e892d44e42
+How will the capstone project be graded in this course?,9a2e2d2008
+Who reviews the project after I submit it?,9a2e2d2008
+Do I also have to grade other students' capstone projects?,9a2e2d2008
+What happens if I skip the peer grading requirement?,9a2e2d2008
+How is the final score for the capstone calculated?,9a2e2d2008
+"After the project submission deadline, how are review assignments given out to each participant?",eae0fb50aa
+"Will there be an Excel sheet with the projects I need to grade, and when does it come out?",eae0fb50aa
+How many projects does each participant get assigned for review after submissions close?,eae0fb50aa
+"Do we get our grading tasks only after the deadline, or earlier in the capstone project?",eae0fb50aa
+What’s the process for assigning capstone projects to reviewers once the deadline passes?,eae0fb50aa
+"I already turned in my capstone project, so why am I not seeing anything to review yet?",a8a7fef016
+"After the submission deadline ends, how do the project reviews get assigned to us?",a8a7fef016
+"Can I pick which capstone projects I want to evaluate, or is it assigned automatically?",a8a7fef016
+Why is the review list still empty even though I submitted my project already?,a8a7fef016
+Am I allowed to start reviewing projects before the assigned list is published?,a8a7fef016
+Where can I look for project ideas and datasets for the capstone?,e76a70cde3
+Is there a GitHub page with suggestions for datasets I can use in the project?,e76a70cde3
+What’s the best place to get inspiration for the capstone project topic?,e76a70cde3
+Can I find some tips and guidelines together with project ideas somewhere?,e76a70cde3
+Do you have a link with example datasets and ideas for the project?,e76a70cde3
+"Do I have to use Airflow, Mage, or Kestra in the capstone project, or is a simple Python script enough?",d4f7c08ea1
+Will I lose points if my ingestion pipeline is just a plain script that loads and indexes the data?,d4f7c08ea1
+"Is a Jupyter notebook acceptable for the capstone ingestion part, and how many points would that get?",d4f7c08ea1
+When does it actually make sense to use an orchestration tool in the capstone instead of keeping the pipeline simple?,d4f7c08ea1
+"Should I add an orchestrator just to satisfy the project rubric, or only if the data ingestion needs it?",d4f7c08ea1
+How can I evaluate a recommender-style RAG project if I don’t have obvious ground-truth Q&A pairs?,9b0e2d6a47
+Is there a good way to create synthetic test queries for each item so I can measure retrieval quality?,9b0e2d6a47
+"For ranking-based RAG, should I use hit rate or something like MRR/NDCG to judge results?",9b0e2d6a47
+How do people use an LLM as a judge to score end-to-end RAG answers in practice?,9b0e2d6a47
+"When multiple items could be correct, what metric works better than just checking whether the top result is right?",9b0e2d6a47
+"What's a practical chunking approach for a big PDF corpus, and should I spend time trying to perfect it first?",6f2a8b3d10
+"For long docs with lots of text, is it okay to start with fixed chunks, or should I jump straight to smarter splitting?",6f2a8b3d10
+How do I chunk structured documents like legal or financial files without losing exact wording in search?,6f2a8b3d10
+"Is it worth adding LLM-made summaries to each chunk, and how would that help retrieval?",6f2a8b3d10
+What tools would you recommend for turning PDFs into cleaner markdown before I chunk them?,6f2a8b3d10
+What do you mean by reproducibility in the project—should a reviewer be able to run everything from the repo only?,e5d8a2c761
+Do I need to put my API keys or hosted-service credentials in the GitHub repo so the project can be checked?,e5d8a2c761
+How should I let someone rebuild the search index and ingest the dataset from scratch when they clone my repo?,e5d8a2c761
+What’s the right way to handle environment variables for the project so reviewers can use their own keys?,e5d8a2c761
+Which model and dependency setup should I use to make the project cheap to run and easy to reproduce?,e5d8a2c761
+"Can I do the homework and capstone in JavaScript or another non-Python language, or should I stick to Python?",ea815eb858
+"If I choose Go, Rust, Java, or TypeScript for the project, what kind of README and setup instructions do I need to include?",ea815eb858
+"Is it actually allowed to submit a non-Python stack for the final project, or does the course expect Python only?",ea815eb858
+"What should I write so the reviewer can run my project on Windows, macOS, and Linux if I use a different language?",ea815eb858
+How detailed do the install and run steps need to be for a project that is not in Python?,ea815eb858
+Where do I look to see past LLM Zoomcamp capstone projects?,930286278d
+Is there a place with old LLM Zoomcamp project submissions I can browse?,930286278d
+Can I check previous capstone project repos for LLM Zoomcamp somewhere?,930286278d
+Do you have links to LLM Zoomcamp projects from earlier years?,930286278d
+Where can I find examples of submitted LLM Zoomcamp projects to get a sense of the expected quality?,930286278d
+Do I need to reserve my capstone idea before I start it?,897a350476
+Is it necessary to announce my project topic somewhere before working on it?,897a350476
+Can I just begin a capstone project without getting approval first?,897a350476
+"If I pick a topic that’s similar to another project, is that allowed?",897a350476
+Where can I get feedback on my project idea or check what kind of scope is expected?,897a350476
+Can I submit a WhatsApp or Telegram bot instead of a web app for the capstone project?,7318a90b14
+"Is there any rule that says my project has to be a website, or can I use a CLI or Slack app too?",7318a90b14
+Do you allow notebooks or other custom interfaces as the end-user version of the project?,7318a90b14
+"If I build my project as a bot or some other interface, will it still count as long as it meets the evaluation criteria?",7318a90b14
+"Does the course teach how to make a Telegram or WhatsApp interface, or do I need to figure that out myself?",7318a90b14
+What should I use to pull text out of PDFs for a RAG app if I don’t want to pick the wrong tool?,d8b28c47a0
+"For scanned PDFs with no text layer, which OCR option works best in this course project?",d8b28c47a0
+Is there a recommended library for turning PDF docs into Markdown or JSON for RAG?,d8b28c47a0
+Can I use something like PyMuPDF or unstructured to process different document layouts in my project?,d8b28c47a0
+Should I just test a few extraction tools on my files and go with whichever gives the cleanest text?,d8b28c47a0
+"Can I use the workshop content in my own capstone project, or is it just for learning?",d850a0e7ea
+Is it okay to use dlt from this workshop in other projects outside the course?,d850a0e7ea
+Would I be allowed to apply these materials in something like an MLOps Zoomcamp project?,d850a0e7ea
+"Since dlt is open source, can I reuse the workshop examples in my own work?",d850a0e7ea
+"If I have questions while using the workshop material in a project, can I ask about that too?",d850a0e7ea
+How do I start a new dlt project for loading files from the cloud?,6bceeebf04
+What command do I run to initialize a dlt project with filesystem and duckdb?,6bceeebf04
+"If I want to ingest cloud data with dlt, how should I set up the project first?",6bceeebf04
+What’s the quickest way to create a fresh dlt filesystem+duckdb project?,6bceeebf04
+Where do I begin if I’m following the dlt filesystem tutorial for cloud loading?,6bceeebf04
+"Why do I get `FileNotFoundError: Table notion_pages___homework does not exist` when I run `db.open_table(""notion_pages___homework"")`?",0407213397
+"I changed the table name to `notion_pages___homework`, but it still says the table doesn't exist. What am I missing?",0407213397
+What causes the `Please first call db.create_table(...)` error in the dlt homework pipeline?,0407213397
+"If my pipeline keeps looking for `employee_handbook` instead of `homework`, where should I check?",0407213397
+How do I fix the table-not-found error when opening `notion_pages___homework` in the workshop code?,0407213397
+Why am I getting FileNotFoundError that says notion_pages___homework doesn't exist when I run main()?,e95bfafc0e
+What table name should I open in line 3 for this dlt homework code?,e95bfafc0e
+How do I fix the error about calling db.create_table before opening notion_pages___homework?,e95bfafc0e
+Is the issue that I'm using the wrong table in db.open_table for the Notion pages homework?,e95bfafc0e
+What should the line with db.open_table look like so main() works without the table-not-found error?,e95bfafc0e
+How can I see all the tables that exist in the database?,e394e6f738
+Is there a way to list the db tables from code?,e394e6f738
+What method should I use to get the names of every table in the database?,e394e6f738
+How do I check which tables were created in the db?,e394e6f738
+Can I print out all table names in the database somehow?,e394e6f738
+"Does dlt already support ClickHouse or StarRocks, or are those connectors still missing?",cd19f122f3
+Can I use dlt directly with ClickHouse or StarRocks right now?,cd19f122f3
+Are there any built-in connectors in dlt for ClickHouse and StarRocks?,cd19f122f3
+"If dlt doesn’t have ClickHouse or StarRocks connectors, is the project open to adding them later?",cd19f122f3
+Has the community contributed connectors for ClickHouse or StarRocks in dlt yet?,cd19f122f3
+Why am I getting a 401 Unauthorized from the Notion search API in the notebook?,0dfba07ace
+How do I fix a notebook error that says it doesn't have secret access for api.notion.com/v1/search?,0dfba07ace
+"Could this Notion API 401 be caused by a bad or expired token, and how do I check?",0dfba07ace
+What should I verify if the notebook can't access Notion and keeps failing on authorization?,0dfba07ace
+Which Notion API settings or permissions should I double-check when I see an unauthorized error in this workshop notebook?,0dfba07ace
+"Why does pip keep giving me requests 2.28 when lancedb needs 2.32, and what command should I use to force the newer one?",4b30b918bc
+Is there a way to install requests straight from the official source so I can get v2.32.3 instead of the older version?,4b30b918bc
+My setup is stuck on requests 2.28 and lancedb complains — how do I upgrade it using a GitHub zip URL?,4b30b918bc
+I’m getting a version mismatch with requests for lancedb; what exact pip install command fixes it?,4b30b918bc
+"If I see a 401 Client Error during this setup, could it mean my key access is wrong, and how do I install the right requests release anyway?",4b30b918bc

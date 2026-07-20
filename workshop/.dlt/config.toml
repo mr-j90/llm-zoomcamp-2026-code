@@ -1,0 +1,16 @@
+# put your configuration values here
+
+[runtime]
+log_level="WARNING"  # the system log level of dlt
+# use the dlthub_telemetry setting to enable/disable anonymous usage data reporting, see https://dlthub.com/docs/reference/telemetry
+dlthub_telemetry = true
+
+[sources.filesystem]
+# Base directory containing this repo's Claude Code session-log folders.
+# file_glob (set in filesystem_pipeline.py) selects the folders/files under it.
+bucket_url = "file:///Users/jordan/.claude/projects"
+
+[sources.agent_traces]
+# Public test "agent traces" API (Claude Code session logs). No auth required.
+base_url = "https://test-agent-traces-api-xt2e7ottma-ew.a.run.app/"
+
